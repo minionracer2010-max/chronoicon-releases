@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798391791470,
+  "updatedAt": 1798391810586,
   "maintenance": {
     "on": false,
     "message": "",
@@ -21,7 +21,7 @@
     "bgVia": "#0a1f4d",
     "bgTo": "#15408a",
     "card": "#0b2250",
-    "cardOpacity": 0.72,
+    "cardOpacity": 0.3,
     "glow": 0.7,
     "effects": {
       "snow": true,
@@ -39,7 +39,7 @@
       "pulse": false,
       "music": false,
       "song": "winter",
-      "amount": 1
+      "amount": 2
     }
   },
   "icon": null,
