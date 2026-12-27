@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798390326049,
+  "updatedAt": 1798390408155,
   "maintenance": {
     "on": false,
     "message": "",
@@ -14,7 +14,34 @@
     "id": "2e5ba540"
   },
   "tiktok": null,
-  "theme": null,
+  "theme": {
+    "name": "Custom",
+    "accent": "#ff4d5a",
+    "bgFrom": "#050a1c",
+    "bgVia": "#030a21",
+    "bgTo": "#000000",
+    "card": "#1a1c23",
+    "cardOpacity": 0.3,
+    "glow": 0.65,
+    "effects": {
+      "snow": false,
+      "embers": false,
+      "bats": false,
+      "confetti": false,
+      "fireworks": true,
+      "hearts": false,
+      "clovers": false,
+      "petals": false,
+      "stars": true,
+      "matrix": false,
+      "frost": false,
+      "frame": "none",
+      "pulse": false,
+      "music": false,
+      "song": "newyear",
+      "amount": 2
+    }
+  },
   "icon": null,
   "sections": {
     "dashboard": {
