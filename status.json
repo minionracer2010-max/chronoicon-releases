@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798391816466,
+  "updatedAt": 1798391823150,
   "maintenance": {
     "on": false,
     "message": "",
@@ -16,7 +16,7 @@
   "tiktok": null,
   "theme": {
     "name": "Custom",
-    "accent": "#38bdf8",
+    "accent": "#00b3ff",
     "bgFrom": "#050e24",
     "bgVia": "#0a1f4d",
     "bgTo": "#15408a",
