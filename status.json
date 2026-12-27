@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798391779006,
+  "updatedAt": 1798391791470,
   "maintenance": {
     "on": false,
     "message": "",
@@ -15,7 +15,7 @@
   },
   "tiktok": null,
   "theme": {
-    "name": "Christmas Frozen",
+    "name": "Custom",
     "accent": "#38bdf8",
     "bgFrom": "#050e24",
     "bgVia": "#0a1f4d",
@@ -37,7 +37,7 @@
       "frost": true,
       "frame": "none",
       "pulse": false,
-      "music": true,
+      "music": false,
       "song": "winter",
       "amount": 1
     }
