@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798391810586,
+  "updatedAt": 1798391816466,
   "maintenance": {
     "on": false,
     "message": "",
@@ -22,7 +22,7 @@
     "bgTo": "#15408a",
     "card": "#0b2250",
     "cardOpacity": 0.3,
-    "glow": 0.7,
+    "glow": 0.75,
     "effects": {
       "snow": true,
       "embers": false,
