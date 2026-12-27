@@ -1,0 +1,63 @@
+{
+  "updatedAt": 1798390326049,
+  "maintenance": {
+    "on": false,
+    "message": "",
+    "returnAt": 1798364934939,
+    "pauseUploads": false
+  },
+  "banner": {
+    "on": true,
+    "text": "Roblox sign-in isn't working right now. You can still make your icons. Your projects save on your PC, ready to push when sign-in is up.",
+    "link": null,
+    "linkLabel": "",
+    "id": "2e5ba540"
+  },
+  "tiktok": null,
+  "theme": null,
+  "icon": null,
+  "sections": {
+    "dashboard": {
+      "state": "open",
+      "reason": "",
+      "returnAt": 1798366946984
+    },
+    "connection": {
+      "state": "maintenance",
+      "reason": "Roblox sign-in isn't working yet. We're finishing the setup and it should be up soon.\nYou can keep creating in the meantime. Your projects save on your PC, so once sign-in is up, just connect your game and push your icons out.",
+      "returnAt": 1798395000000
+    }
+  },
+  "keepQueue": true,
+  "schedule": {
+    "on": false,
+    "startAt": 1798391507662,
+    "minutes": 60,
+    "sections": [],
+    "message": "",
+    "warnMin": 30
+  },
+  "pages": [],
+  "nav": [],
+  "featured": {
+    "on": false,
+    "id": "",
+    "name": "",
+    "note": "",
+    "design": null
+  },
+  "minVersion": null,
+  "minNotes": "",
+  "features": {
+    "push": true,
+    "pack": true,
+    "discord": true,
+    "music": true,
+    "pictures": true,
+    "party": true
+  },
+  "supportKeys": [],
+  "staff": [],
+  "discordApp": null,
+  "cloudUrl": null
+}
