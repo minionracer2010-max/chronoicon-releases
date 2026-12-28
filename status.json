@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798391823150,
+  "updatedAt": 1798428209138,
   "maintenance": {
     "on": false,
     "message": "",
@@ -42,7 +42,7 @@
       "amount": 2
     }
   },
-  "icon": null,
+  "icon": "df988e45bef89cc15063238f81ef0b0fcfb800f7c60f57650e1b20a81997f2b2",
   "sections": {
     "dashboard": {
       "state": "open",
