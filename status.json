@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798505096712,
+  "updatedAt": 1798506809109,
   "maintenance": {
     "on": false,
     "message": "",
@@ -7,11 +7,11 @@
     "pauseUploads": false
   },
   "banner": {
-    "on": true,
+    "on": false,
     "text": "Roblox sign-in isn't working right now. You can still make your icons. Your projects save on your PC, ready to push when sign-in is up.",
     "link": null,
     "linkLabel": "",
-    "id": "2e5ba540"
+    "id": "989d1b0a"
   },
   "tiktok": null,
   "theme": {
@@ -50,7 +50,7 @@
       "returnAt": 1798366946984
     },
     "connection": {
-      "state": "maintenance",
+      "state": "open",
       "reason": "Roblox sign-in isn't working yet. We're finishing the setup and it should be up soon.\nYou can keep creating in the meantime. Your projects save on your PC, so once sign-in is up, just connect your game and push your icons out.",
       "returnAt": 1798979700000
     }
