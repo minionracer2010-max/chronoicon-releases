@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798464932916,
+  "updatedAt": 1798505096712,
   "maintenance": {
     "on": false,
     "message": "",
@@ -51,7 +51,7 @@
     },
     "connection": {
       "state": "maintenance",
-      "reason": "Roblox sign-in isn't working yet. We're finishing the setup and it should be up soon.\nYou can keep creating in the meantime. Your projects save on your PC, so once sign-in is up, just connect your game and push your icons out.\nso for now just use Advanced use open Cloud API key for now until its up",
+      "reason": "Roblox sign-in isn't working yet. We're finishing the setup and it should be up soon.\nYou can keep creating in the meantime. Your projects save on your PC, so once sign-in is up, just connect your game and push your icons out.",
       "returnAt": 1798979700000
     }
   },
