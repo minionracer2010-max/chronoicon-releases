@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798513892258,
+  "updatedAt": 1798514158822,
   "maintenance": {
     "on": false,
     "message": "",
@@ -14,34 +14,7 @@
     "id": "989d1b0a"
   },
   "tiktok": null,
-  "theme": {
-    "name": "Custom",
-    "accent": "#00b3ff",
-    "bgFrom": "#050e24",
-    "bgVia": "#0a1f4d",
-    "bgTo": "#15408a",
-    "card": "#0b2250",
-    "cardOpacity": 0.3,
-    "glow": 0.75,
-    "effects": {
-      "snow": true,
-      "embers": false,
-      "bats": false,
-      "confetti": false,
-      "fireworks": false,
-      "hearts": false,
-      "clovers": false,
-      "petals": false,
-      "stars": false,
-      "matrix": false,
-      "frost": true,
-      "frame": "none",
-      "pulse": false,
-      "music": false,
-      "song": "winter",
-      "amount": 2
-    }
-  },
+  "theme": null,
   "icon": "df988e45bef89cc15063238f81ef0b0fcfb800f7c60f57650e1b20a81997f2b2",
   "sections": {
     "dashboard": {
