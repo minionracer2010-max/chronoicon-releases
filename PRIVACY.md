@@ -1,6 +1,6 @@
 # ChronoIcon Privacy Policy
 
-Last updated: December 27, 2026
+Last updated: December 28, 2026
 
 ChronoIcon is an app that puts countdowns on Roblox game icons and thumbnails. It is not made by, or connected to, Roblox.
 
@@ -19,7 +19,7 @@ The app never sees your Roblox password. You sign in on Roblox's own website.
 ## Where it is kept
 
 - Your designs, pictures, settings and activity list are saved on your computer.
-- Your Roblox sign-in, API key and Discord webhook are saved on your computer in encrypted form.
+- Your Roblox sign-in and Discord webhook (and an API key, if you saved one in an older version) are saved on your computer in encrypted form.
 
 ## The cloud (only if you turn it on for a countdown)
 
@@ -27,7 +27,7 @@ If you pick "Keep going when this computer is off", these are sent to ChronoIcon
 
 - The finished pictures for that countdown, and when each one goes live.
 - The name and ID of the games it is for, and the ID of the icon and thumbnails that were there before.
-- A separate Roblox login made for this countdown, or your API key if you use one. It is stored encrypted.
+- A separate Roblox login made for this countdown. It is stored encrypted.
 - Your Discord webhook, if you use alerts. It is stored encrypted.
 
 It is only used to run that countdown. Logins, webhooks and pictures are erased when the countdown ends or you stop it. If your original art couldn't be put back, the login is kept for up to 7 days so you can try again. A list of what happened is kept for 7 days, then erased.
