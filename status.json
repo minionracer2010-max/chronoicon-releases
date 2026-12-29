@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798506809109,
+  "updatedAt": 1798509854367,
   "maintenance": {
     "on": false,
     "message": "",
@@ -50,9 +50,9 @@
       "returnAt": 1798366946984
     },
     "connection": {
-      "state": "open",
+      "state": "maintenance",
       "reason": "Roblox sign-in isn't working yet. We're finishing the setup and it should be up soon.\nYou can keep creating in the meantime. Your projects save on your PC, so once sign-in is up, just connect your game and push your icons out.",
-      "returnAt": 1798979700000
+      "returnAt": 1798893300000
     }
   },
   "keepQueue": true,
@@ -65,7 +65,92 @@
     "warnMin": 30
   },
   "pages": [],
-  "nav": [],
+  "nav": [
+    {
+      "id": "dashboard",
+      "label": "",
+      "badge": "",
+      "group": "Create"
+    },
+    {
+      "id": "editor",
+      "label": "",
+      "badge": "",
+      "group": "Create"
+    },
+    {
+      "id": "library",
+      "label": "",
+      "badge": "",
+      "group": "Create"
+    },
+    {
+      "id": "art",
+      "label": "",
+      "badge": "",
+      "group": "Create"
+    },
+    {
+      "id": "storefront",
+      "label": "",
+      "badge": "",
+      "group": "Publish"
+    },
+    {
+      "id": "scheduler",
+      "label": "",
+      "badge": "",
+      "group": "Publish"
+    },
+    {
+      "id": "planner",
+      "label": "",
+      "badge": "",
+      "group": "Publish"
+    },
+    {
+      "id": "activity",
+      "label": "",
+      "badge": "",
+      "group": "Publish"
+    },
+    {
+      "id": "connection",
+      "label": "",
+      "badge": "",
+      "group": "Publish"
+    },
+    {
+      "id": "pack",
+      "label": "",
+      "badge": "",
+      "group": "Publish"
+    },
+    {
+      "id": "hype",
+      "label": "",
+      "badge": "",
+      "group": "Grow"
+    },
+    {
+      "id": "perks",
+      "label": "",
+      "badge": "",
+      "group": "Grow"
+    },
+    {
+      "id": "news",
+      "label": "",
+      "badge": "",
+      "group": "Grow"
+    },
+    {
+      "id": "01af64c3-a6c4",
+      "label": "",
+      "badge": "",
+      "group": "Coming up"
+    }
+  ],
   "featured": {
     "on": false,
     "id": "",
