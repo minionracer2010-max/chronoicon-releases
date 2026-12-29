@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798510656444,
+  "updatedAt": 1798512104417,
   "maintenance": {
     "on": false,
     "message": "",
@@ -84,9 +84,11 @@
       "eta": null,
       "link": "https://www.youtube.com/@ChronoIconStudio",
       "linkLabel": "Subscribe",
-      "tiktok": false
+      "tiktok": false,
+      "blocks": []
     }
   ],
+  "workshop": [],
   "nav": [
     {
       "id": "dashboard",
@@ -192,6 +194,7 @@
   },
   "supportKeys": [],
   "staff": [],
-  "discordApp": null,
-  "cloudUrl": "https://chronoicon-cloud.minionracer2010.workers.dev"
+  "discordApp": "1587296777298780162",
+  "cloudUrl": "https://chronoicon-cloud.minionracer2010.workers.dev",
+  "latest": null
 }
