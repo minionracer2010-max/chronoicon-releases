@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798512104417,
+  "updatedAt": 1798512187141,
   "maintenance": {
     "on": false,
     "message": "",
@@ -193,7 +193,16 @@
     "party": true
   },
   "supportKeys": [],
-  "staff": [],
+  "staff": [
+    {
+      "id": "9cdc3623-3835-409d-a7a3-a926b192e11a",
+      "name": "TheBigb",
+      "role": "admin",
+      "salt": "6725342e0062f7d24cdad67c29653b46",
+      "hash": "1ceb14c1a94637fa75b8778c7814a403b2457a6b62f22fc2ca4babfbcaf54798",
+      "addedAt": 1798512178226
+    }
+  ],
   "discordApp": "1587296777298780162",
   "cloudUrl": "https://chronoicon-cloud.minionracer2010.workers.dev",
   "latest": null
