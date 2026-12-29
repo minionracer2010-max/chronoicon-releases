@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798512187141,
+  "updatedAt": 1798513892258,
   "maintenance": {
     "on": false,
     "message": "",
@@ -205,5 +205,5 @@
   ],
   "discordApp": "1587296777298780162",
   "cloudUrl": "https://chronoicon-cloud.minionracer2010.workers.dev",
-  "latest": null
+  "latest": "3.2.1"
 }
