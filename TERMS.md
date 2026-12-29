@@ -1,6 +1,6 @@
 # ChronoIcon Terms of Service
 
-Last updated: December 27, 2026
+Last updated: December 28, 2026
 
 By using ChronoIcon, you agree to these terms. If you don't agree, please don't use the app.
 
@@ -13,7 +13,6 @@ ChronoIcon helps you design countdown icons and thumbnails and put them on your 
 - Only connect accounts and games that you own or are allowed to manage.
 - Only upload pictures you have the right to use.
 - Follow the Roblox Terms of Use and Community Standards. You are responsible for what you publish.
-- Keep your API key private.
 - Don't use the app to harm others, spam, or get around Roblox's rules or limits.
 
 ## Your work
