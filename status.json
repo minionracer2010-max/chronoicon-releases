@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798514158822,
+  "updatedAt": 1798514163924,
   "maintenance": {
     "on": false,
     "message": "",
@@ -14,7 +14,34 @@
     "id": "989d1b0a"
   },
   "tiktok": null,
-  "theme": null,
+  "theme": {
+    "name": "Christmas Frozen",
+    "accent": "#38bdf8",
+    "bgFrom": "#050e24",
+    "bgVia": "#0a1f4d",
+    "bgTo": "#15408a",
+    "card": "#0b2250",
+    "cardOpacity": 0.72,
+    "glow": 0.7,
+    "effects": {
+      "snow": true,
+      "embers": false,
+      "bats": false,
+      "confetti": false,
+      "fireworks": false,
+      "hearts": false,
+      "clovers": false,
+      "petals": false,
+      "stars": false,
+      "matrix": false,
+      "frost": true,
+      "frame": "none",
+      "pulse": false,
+      "music": true,
+      "song": "winter",
+      "amount": 1
+    }
+  },
   "icon": "df988e45bef89cc15063238f81ef0b0fcfb800f7c60f57650e1b20a81997f2b2",
   "sections": {
     "dashboard": {
