@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798708239455,
+  "updatedAt": 1798708242994,
   "maintenance": {
     "on": false,
     "message": "",
@@ -15,7 +15,7 @@
   },
   "tiktok": null,
   "theme": {
-    "name": "4th of July Fireworks",
+    "name": "Custom",
     "accent": "#ff4d5a",
     "bgFrom": "#050a1c",
     "bgVia": "#0c1738",
