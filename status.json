@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798514168515,
+  "updatedAt": 1798708224894,
   "maintenance": {
     "on": false,
     "message": "",
@@ -15,14 +15,14 @@
   },
   "tiktok": null,
   "theme": {
-    "name": "Custom",
-    "accent": "#38bdf8",
-    "bgFrom": "#050e24",
-    "bgVia": "#0a1f4d",
-    "bgTo": "#15408a",
-    "card": "#0b2250",
-    "cardOpacity": 0.72,
-    "glow": 0.7,
+    "name": "Midnight Snowfall",
+    "accent": "#8ea8ff",
+    "bgFrom": "#04060f",
+    "bgVia": "#0a1024",
+    "bgTo": "#141d40",
+    "card": "#0c1330",
+    "cardOpacity": 0.76,
+    "glow": 0.65,
     "effects": {
       "snow": true,
       "embers": false,
@@ -32,14 +32,14 @@
       "hearts": false,
       "clovers": false,
       "petals": false,
-      "stars": false,
+      "stars": true,
       "matrix": false,
-      "frost": true,
+      "frost": false,
       "frame": "none",
       "pulse": false,
-      "music": false,
+      "music": true,
       "song": "winter",
-      "amount": 1
+      "amount": 1.2
     }
   },
   "icon": "df988e45bef89cc15063238f81ef0b0fcfb800f7c60f57650e1b20a81997f2b2",
