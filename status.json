@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798708224894,
+  "updatedAt": 1798708231352,
   "maintenance": {
     "on": false,
     "message": "",
@@ -15,12 +15,12 @@
   },
   "tiktok": null,
   "theme": {
-    "name": "Midnight Snowfall",
-    "accent": "#8ea8ff",
-    "bgFrom": "#04060f",
-    "bgVia": "#0a1024",
-    "bgTo": "#141d40",
-    "card": "#0c1330",
+    "name": "First Frost",
+    "accent": "#a5d8ff",
+    "bgFrom": "#08111c",
+    "bgVia": "#122438",
+    "bgTo": "#1e3a56",
+    "card": "#102133",
     "cardOpacity": 0.76,
     "glow": 0.65,
     "effects": {
@@ -32,14 +32,14 @@
       "hearts": false,
       "clovers": false,
       "petals": false,
-      "stars": true,
+      "stars": false,
       "matrix": false,
-      "frost": false,
+      "frost": true,
       "frame": "none",
       "pulse": false,
       "music": true,
       "song": "winter",
-      "amount": 1.2
+      "amount": 0.6
     }
   },
   "icon": "df988e45bef89cc15063238f81ef0b0fcfb800f7c60f57650e1b20a81997f2b2",
