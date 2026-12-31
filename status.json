@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798708242994,
+  "updatedAt": 1798708247220,
   "maintenance": {
     "on": false,
     "message": "",
@@ -37,7 +37,7 @@
       "frost": false,
       "frame": "none",
       "pulse": false,
-      "music": true,
+      "music": false,
       "song": "newyear",
       "amount": 1
     }
